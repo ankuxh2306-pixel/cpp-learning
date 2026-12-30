@@ -1,0 +1,8 @@
+# Build output
+*.exe
+*.out
+*.o
+
+# Editor files
+tempCodeRunnerFile*
+.vscode/
